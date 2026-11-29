@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:20:37.541073",
+  "updated_at": "2026-11-29T13:24:35.852469",
   "model_colors": {
     "cmems": "#00D4FF",
     "fcoo": "#FF8C42"
@@ -14,12 +14,12 @@
       "mean_error_pct": 459.27,
       "median_error_pct": 145.13,
       "recent_7d": {
-        "n": 23,
-        "mean_km": 11.46
+        "n": 21,
+        "mean_km": 11.56
       },
       "recent_30d": {
-        "n": 127,
-        "mean_km": 3.89
+        "n": 125,
+        "mean_km": 3.95
       }
     },
     "fcoo": {
