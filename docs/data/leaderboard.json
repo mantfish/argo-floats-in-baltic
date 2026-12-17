@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:46:06.317091",
+  "updated_at": "2026-12-17T15:19:00.836537",
   "model_colors": {
     "cmems": "#00D4FF",
     "fcoo": "#FF8C42"
@@ -14,12 +14,12 @@
       "mean_error_pct": 467.25,
       "median_error_pct": 148.2,
       "recent_7d": {
-        "n": 24,
-        "mean_km": 7.41
+        "n": 22,
+        "mean_km": 7.95
       },
       "recent_30d": {
-        "n": 123,
-        "mean_km": 5.43
+        "n": 120,
+        "mean_km": 5.42
       }
     },
     "fcoo": {
@@ -31,12 +31,12 @@
       "mean_error_pct": 249.88,
       "median_error_pct": 100.0,
       "recent_7d": {
-        "n": 10,
-        "mean_km": 2.63
+        "n": 9,
+        "mean_km": 2.83
       },
       "recent_30d": {
-        "n": 54,
-        "mean_km": 3.26
+        "n": 51,
+        "mean_km": 3.35
       }
     }
   },
