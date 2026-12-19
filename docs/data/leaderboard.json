@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:04:00.086078",
+  "updated_at": "2026-12-19T14:08:54.002384",
   "model_colors": {
     "cmems": "#00D4FF",
     "fcoo": "#FF8C42"
@@ -14,8 +14,8 @@
       "mean_error_pct": 463.39,
       "median_error_pct": 146.52,
       "recent_7d": {
-        "n": 30,
-        "mean_km": 6.61
+        "n": 28,
+        "mean_km": 6.29
       },
       "recent_30d": {
         "n": 121,
@@ -31,8 +31,8 @@
       "mean_error_pct": 248.56,
       "median_error_pct": 100.0,
       "recent_7d": {
-        "n": 11,
-        "mean_km": 3.63
+        "n": 10,
+        "mean_km": 3.96
       },
       "recent_30d": {
         "n": 49,
