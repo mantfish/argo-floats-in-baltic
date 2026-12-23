@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:34:06.158040",
+  "updated_at": "2026-12-23T11:30:24.536622",
   "model_colors": {
     "cmems": "#00D4FF",
     "fcoo": "#FF8C42"
@@ -8,39 +8,53 @@
     "cmems": {
       "display_name": "CMEMS Baltic",
       "color": "#00D4FF",
-      "n_total": 521,
-      "mean_error_km": 2.74,
+      "n_total": 523,
+      "mean_error_km": 2.73,
       "median_error_km": 0.77,
-      "mean_error_pct": 465.61,
-      "median_error_pct": 146.52,
+      "mean_error_pct": 466.18,
+      "median_error_pct": 147.91,
       "recent_7d": {
-        "n": 24,
-        "mean_km": 3.92
+        "n": 25,
+        "mean_km": 3.76
       },
       "recent_30d": {
-        "n": 122,
-        "mean_km": 5.41
+        "n": 121,
+        "mean_km": 5.17
       }
     },
     "fcoo": {
       "display_name": "FCOO GETM",
       "color": "#FF8C42",
-      "n_total": 248,
-      "mean_error_km": 1.79,
+      "n_total": 250,
+      "mean_error_km": 1.78,
       "median_error_km": 0.43,
-      "mean_error_pct": 248.27,
+      "mean_error_pct": 250.44,
       "median_error_pct": 100.0,
       "recent_7d": {
-        "n": 8,
-        "mean_km": 2.69
+        "n": 10,
+        "mean_km": 2.31
       },
       "recent_30d": {
-        "n": 46,
-        "mean_km": 3.53
+        "n": 47,
+        "mean_km": 3.14
       }
     }
   },
   "recent_events": [
+    {
+      "float_id": "6990707",
+      "model": "fcoo",
+      "t": "2026-12-22T22:40:30",
+      "error_km": 1.6,
+      "error_pct": 560.07
+    },
+    {
+      "float_id": "6990707",
+      "model": "cmems",
+      "t": "2026-12-22T22:40:30",
+      "error_km": 1.86,
+      "error_pct": 654.39
+    },
     {
       "float_id": "3902607",
       "model": "cmems",
@@ -65,9 +79,16 @@
     {
       "float_id": "7902194",
       "model": "fcoo",
-      "t": "2026-12-21T01:49:00",
-      "error_km": 3.03,
-      "error_pct": 355.53
+      "t": "2026-12-21T02:58:00",
+      "error_km": 0.0,
+      "error_pct": null
+    },
+    {
+      "float_id": "7902194",
+      "model": "cmems",
+      "t": "2026-12-21T02:58:00",
+      "error_km": 0.0,
+      "error_pct": null
     },
     {
       "float_id": "7902194",
@@ -75,6 +96,13 @@
       "t": "2026-12-21T01:49:00",
       "error_km": 2.03,
       "error_pct": 237.96
+    },
+    {
+      "float_id": "7902194",
+      "model": "fcoo",
+      "t": "2026-12-21T01:49:00",
+      "error_km": 3.03,
+      "error_pct": 355.53
     },
     {
       "float_id": "6990707",
@@ -120,30 +148,30 @@
     },
     {
       "float_id": "7902194",
-      "model": "cmems",
-      "t": "2026-12-18T23:43:30",
-      "error_km": 2.71,
-      "error_pct": 373.7
-    },
-    {
-      "float_id": "7902194",
       "model": "fcoo",
       "t": "2026-12-18T23:43:30",
       "error_km": 2.57,
       "error_pct": 354.41
     },
     {
-      "float_id": "6990707",
+      "float_id": "7902194",
       "model": "cmems",
-      "t": "2026-12-18T19:37:00",
-      "error_km": 0.33,
-      "error_pct": null
+      "t": "2026-12-18T23:43:30",
+      "error_km": 2.71,
+      "error_pct": 373.7
     },
     {
       "float_id": "6990707",
       "model": "fcoo",
       "t": "2026-12-18T19:37:00",
       "error_km": 0.0,
+      "error_pct": null
+    },
+    {
+      "float_id": "6990707",
+      "model": "cmems",
+      "t": "2026-12-18T19:37:00",
+      "error_km": 0.33,
       "error_pct": null
     },
     {
@@ -183,17 +211,17 @@
     },
     {
       "float_id": "5907314",
-      "model": "fcoo",
-      "t": "2026-12-18T02:10:42",
-      "error_km": 11.38,
-      "error_pct": 137.12
-    },
-    {
-      "float_id": "5907314",
       "model": "cmems",
       "t": "2026-12-18T02:10:42",
       "error_km": 11.62,
       "error_pct": 140.04
+    },
+    {
+      "float_id": "5907314",
+      "model": "fcoo",
+      "t": "2026-12-18T02:10:42",
+      "error_km": 11.38,
+      "error_pct": 137.12
     },
     {
       "float_id": "2904032",
@@ -232,17 +260,17 @@
     },
     {
       "float_id": "6990707",
-      "model": "cmems",
-      "t": "2026-12-16T17:33:00",
-      "error_km": 0.99,
-      "error_pct": 194.42
-    },
-    {
-      "float_id": "6990707",
       "model": "fcoo",
       "t": "2026-12-16T17:33:00",
       "error_km": 0.51,
       "error_pct": 100.0
+    },
+    {
+      "float_id": "6990707",
+      "model": "cmems",
+      "t": "2026-12-16T17:33:00",
+      "error_km": 0.99,
+      "error_pct": 194.42
     },
     {
       "float_id": "3902607",
@@ -330,17 +358,17 @@
     },
     {
       "float_id": "6990707",
-      "model": "fcoo",
-      "t": "2026-12-14T14:32:30",
-      "error_km": 1.56,
-      "error_pct": 311.45
-    },
-    {
-      "float_id": "6990707",
       "model": "cmems",
       "t": "2026-12-14T14:32:30",
       "error_km": 7.77,
       "error_pct": 1552.39
+    },
+    {
+      "float_id": "6990707",
+      "model": "fcoo",
+      "t": "2026-12-14T14:32:30",
+      "error_km": 1.56,
+      "error_pct": 311.45
     },
     {
       "float_id": "2904032",
@@ -362,34 +390,6 @@
       "t": "2026-12-13T13:30:40",
       "error_km": 0.27,
       "error_pct": 35.97
-    },
-    {
-      "float_id": "1902933",
-      "model": "cmems",
-      "t": "2026-12-13T04:17:54",
-      "error_km": 0.13,
-      "error_pct": 100.0
-    },
-    {
-      "float_id": "1902933",
-      "model": "cmems",
-      "t": "2026-12-13T03:40:32",
-      "error_km": 0.88,
-      "error_pct": 100.0
-    },
-    {
-      "float_id": "2904044",
-      "model": "cmems",
-      "t": "2026-12-13T03:21:03",
-      "error_km": 13.17,
-      "error_pct": 776.5
-    },
-    {
-      "float_id": "5907314",
-      "model": "cmems",
-      "t": "2026-12-13T03:14:53",
-      "error_km": 31.07,
-      "error_pct": 2713.39
     }
   ]
 }
